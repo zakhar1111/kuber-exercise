@@ -22,7 +22,7 @@ jobs:
       matrix:
         include:
         - language: csharp
-         # build-mode: none
+          build-mode: none
           
     steps:
     - name: Checkout repository
